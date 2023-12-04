@@ -43,9 +43,11 @@
 ![wiki-build-10](https://i.imgur.com/J6bgHcI.png)
 * Search for and install Lombok then click Apply then Ok.
 
-## Building The Client
 
 ![wiki-build-11](https://i.imgur.com/zVkEkYf.png)
+
+## Building The Client
+
 * Refresh Gradle now we have IntelliJ configured.
 
 ![wiki-build-12](https://i.imgur.com/usmKod5.png)
